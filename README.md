@@ -20,7 +20,27 @@ React · Electron · Node.js · Express · PostgreSQL · PGlite
 
 ## Project gallery
 
-Screenshots and demonstrations will be added after review. No simulated screenshots are presented as actual application interfaces.
+Original project images previously shared on LinkedIn. All customer, transaction, and business records displayed in the application screenshots are demonstration data.
+
+### Dashboard
+
+![Dashboard](./dashboard.jpg)
+
+### Order details
+
+![Order details](./order-details.jpg)
+
+### Measurement workspace
+
+![Measurement workspace](./measurements.jpg)
+
+### English login
+
+![English login](./login-english.jpg)
+
+### Arabic login
+
+![Arabic login](./login-arabic.jpg)
 
 ## About this repository
 
